@@ -1,3 +1,4 @@
+# How would you do this if order by desc?
 SELECT 'Low Salary' AS category,
     COUNT(*) AS accounts_count
 FROM Accounts

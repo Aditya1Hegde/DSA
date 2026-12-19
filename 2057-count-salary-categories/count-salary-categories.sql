@@ -1,0 +1,14 @@
+SELECT 'Low Salary' AS category,
+    COUNT(*) AS accounts_count
+FROM Accounts
+Where income<20000
+Union 
+Select 'Average Salary' AS category,
+    count(*) AS accounts_salary
+FROM Accounts
+Where income between 20000 and 50000
+Union 
+select 'High Salary' AS salary,
+    count(*) AS accounts_count
+from Accounts
+where income>50000
